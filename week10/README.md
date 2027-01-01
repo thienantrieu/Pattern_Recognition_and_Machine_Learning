@@ -13,5 +13,10 @@ full-batch gradient descent training loop.
   (activation function, hidden layer size, epochs, learning rate)
 - **Evaluation:** test accuracy, class-wise accuracy, precision
   and confusion matrix
+- Requires Deep Learning Tool for visualization and Symbolic Math Toolbox for the symbolic Dirac delta function
+
+**Test accuracy:** 99.1 %
+
+![Confusion matrix](confusion_matrix.png)
 
 File: `workshop3.m`
