@@ -17,3 +17,17 @@ The data was split without shuffling into training (first 2/3,
 k = 3 gave the best test result (smallest k if tied). Ties are resolved by decreasing k.
 
 File: `exercise.m`
+
+## Workshop: Features and Elementary Classification
+Implemented a linear classifier trained with the Perceptron rule
+for a two-class problem with four original features.
+
+- **Feature extraction:** PCA, keeping three principal components
+- **Data split:** random 2/3 training, 1/3 test (fixed seed)
+- **Feature selection:** best pair of components by Fisher
+  discriminant ratio (FDR), evaluated on the training set
+- **Normalisation:** z-score standardisation using training set
+  statistics
+- **Result:** 100 % accuracy on the test set (33 samples)
+
+File: `workshop.m`
