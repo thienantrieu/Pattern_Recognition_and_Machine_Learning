@@ -9,7 +9,7 @@ standardised features and a predefined training/test split
 - **Gaussian classifier:** own implementation, quadratic
   discriminant with class-specific covariances
 - **Decision tree:** MATLAB `fitctree`
-- **Bagged trees:** 11 bootstrap trees, majority vote
+- **Random forest (Bagged trees):** 11 bootstrap trees, majority vote
 
 | Model         | Test accuracy | Class 1 | Class 2 | Class 3 |
 |---------------|---------------|---------|---------|---------|
