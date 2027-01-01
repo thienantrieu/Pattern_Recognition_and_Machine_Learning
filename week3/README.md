@@ -1,10 +1,10 @@
 # Week 3
 
 ## Homework: Feature Processing
-1. Computed the Fisher discriminant ratio (FDR) to evaluate how well
+- Computed the Fisher discriminant ratio (FDR) to evaluate how well
    features, individually and jointly, separate two classes in a
    two-dimensional feature space.
-2. Normalised two-dimensional data using min-max scaling,
+- Normalised two-dimensional data using min-max scaling,
    standardisation (z-score) and sigmoidal (logistic) scaling.
    
 File: `homework.m`
