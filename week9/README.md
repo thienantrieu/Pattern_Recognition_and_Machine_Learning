@@ -7,7 +7,9 @@
   likelihood
 - Compared the kNN estimate with a Gaussian kernel density estimate
   (bandwidth by Silverman's rule) and a histogram
-   
+
+![Density estimates](density_estimates.png)
+
 File: `homework.m`
 
 ## Exercise: Mixture model
