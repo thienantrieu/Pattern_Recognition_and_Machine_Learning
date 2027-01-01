@@ -11,7 +11,7 @@ File: `homework.m`
 ## Exercise: 
 Implemented a random forest with bootstrap sampling and majority
 voting, using MATLAB's `fitctree` to train the individual trees
-(random subset of about √p of the p features at each split).
+(random subset of about \sqrt{p} of the p features at each split).
 
 - Compared test accuracy against a single decision tree
 - Data split: random 2/3 for training, 1/3 for testing
