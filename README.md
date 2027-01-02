@@ -23,7 +23,7 @@ folder for week 4, as that week was spent on the week 3 workshop.
 
 ## Course Project
 
-[Air-drawn digit recognition](project_digits3d/): 97.4 %
+[Air-drawn digit recognition](project/): 97.4 %
 cross-validation accuracy with a 1-NN classifier.
 
 ## Requirements
