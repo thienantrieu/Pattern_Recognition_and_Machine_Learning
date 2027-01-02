@@ -149,6 +149,8 @@ for cv_i = 1:k_fold
     end
 end
 
+save cv_results.mat NN_acc kNN_acc
+
 %%
 clearvars
 close all
