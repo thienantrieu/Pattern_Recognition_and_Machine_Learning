@@ -19,3 +19,7 @@ See the [full report](project_report.pdf).
 
 The training data is not included. To run the classifier, you need
 the course data set.
+
+![Confusion matrix](images/confusion_matrix.png)
+![Raw stroke](images/raw_stroke.png)
+![Interpolated stroke](images/interpolated_stroke.png)
